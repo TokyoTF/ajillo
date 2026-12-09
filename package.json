@@ -1,6 +1,6 @@
 {
   "name": "ajillo",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "description": "Lightweight, fast HTML parser with CSS selectors and extraction helpers: a dependency-free alternative to cheerio.",
   "type": "module",
   "main": "./dist/index.cjs",
