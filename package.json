@@ -1,0 +1,65 @@
+{
+  "name": "ajillo",
+  "version": "1.0.0",
+  "description": "Lightweight, fast HTML parser with CSS selectors and extraction helpers: a dependency-free alternative to cheerio.",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "check": "npm run typecheck && npm test && npm run build",
+    "prepublishOnly": "npm run check",
+    "bench": "bun bench/index.ts",
+    "bench:compare": "bun bench/compare.ts",
+    "bench:memory": "node --expose-gc bench/memory.ts",
+    "bench:compact": "node --expose-gc bench/compact.ts"
+  },
+  "keywords": [
+    "html",
+    "html-parser",
+    "parser",
+    "css",
+    "selector",
+    "scraping",
+    "web-scraping",
+    "cheerio",
+    "dom"
+  ],
+  "author": "TokyoTF",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TokyoTF/ajillo.git"
+  },
+  "homepage": "https://github.com/TokyoTF/ajillo#readme",
+  "bugs": {
+    "url": "https://github.com/TokyoTF/ajillo/issues"
+  },
+  "license": "MIT",
+  "sideEffects": false,
+  "devDependencies": {
+    "tsup": "8.5.1",
+    "typescript": "5.9.3",
+    "vitest": "5.1.2"
+  }
+}
